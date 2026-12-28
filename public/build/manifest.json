@@ -1,0 +1,103 @@
+{
+  "_fonts-C9MNnjVw.css": {
+    "file": "assets/fonts-C9MNnjVw.css",
+    "src": "_fonts-C9MNnjVw.css"
+  },
+  "_instrument-sans-400-normal-D1W7dsQl.woff": {
+    "file": "assets/instrument-sans-400-normal-D1W7dsQl.woff",
+    "src": "_instrument-sans-400-normal-D1W7dsQl.woff"
+  },
+  "_instrument-sans-400-normal-DRC__1Mx.woff2": {
+    "file": "assets/instrument-sans-400-normal-DRC__1Mx.woff2",
+    "src": "_instrument-sans-400-normal-DRC__1Mx.woff2"
+  },
+  "_instrument-sans-500-normal-Dk9ku72i.woff2": {
+    "file": "assets/instrument-sans-500-normal-Dk9ku72i.woff2",
+    "src": "_instrument-sans-500-normal-Dk9ku72i.woff2"
+  },
+  "_instrument-sans-500-normal-Z6ESRlEs.woff": {
+    "file": "assets/instrument-sans-500-normal-Z6ESRlEs.woff",
+    "src": "_instrument-sans-500-normal-Z6ESRlEs.woff"
+  },
+  "_instrument-sans-600-normal-B7fBEWYG.woff2": {
+    "file": "assets/instrument-sans-600-normal-B7fBEWYG.woff2",
+    "src": "_instrument-sans-600-normal-B7fBEWYG.woff2"
+  },
+  "_instrument-sans-600-normal-B9e8oLYv.woff": {
+    "file": "assets/instrument-sans-600-normal-B9e8oLYv.woff",
+    "src": "_instrument-sans-600-normal-B9e8oLYv.woff"
+  },
+  "_phaser.esm-D_FV9Faq.js": {
+    "file": "assets/phaser.esm-D_FV9Faq.js",
+    "name": "phaser.esm"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-WOFkWuRt.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/games/breakout/game.ts": {
+    "file": "assets/game-C9Pi9lqV.js",
+    "name": "game",
+    "src": "resources/games/breakout/game.ts",
+    "isEntry": true,
+    "imports": [
+      "_phaser.esm-D_FV9Faq.js"
+    ],
+    "css": [
+      "assets/game-Cy4_dpNP.css"
+    ]
+  },
+  "resources/games/minesweeper/game.ts": {
+    "file": "assets/game-BL-k83S0.js",
+    "name": "game",
+    "src": "resources/games/minesweeper/game.ts",
+    "isEntry": true,
+    "imports": [
+      "_phaser.esm-D_FV9Faq.js"
+    ],
+    "css": [
+      "assets/game-thR_9u5G.css"
+    ]
+  },
+  "resources/games/sudoku/game.ts": {
+    "file": "assets/game-CE1zsOFV.js",
+    "name": "game",
+    "src": "resources/games/sudoku/game.ts",
+    "isEntry": true,
+    "imports": [
+      "_phaser.esm-D_FV9Faq.js"
+    ],
+    "css": [
+      "assets/game-thR_9u5G.css"
+    ]
+  },
+  "resources/games/tetris/game.ts": {
+    "file": "assets/game-BaOXxJL-.js",
+    "name": "game",
+    "src": "resources/games/tetris/game.ts",
+    "isEntry": true,
+    "imports": [
+      "_phaser.esm-D_FV9Faq.js"
+    ],
+    "css": [
+      "assets/game-Cy_qmdj7.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BvRk9kiK.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/passkeys.js": {
+    "file": "assets/passkeys-ZWACIUjA.js",
+    "name": "passkeys",
+    "src": "resources/js/passkeys.js",
+    "isEntry": true
+  }
+}
