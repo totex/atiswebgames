@@ -16,7 +16,7 @@
     </head>
     <body class="bg-[#171c19] text-[#f1f5f2] flex p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
         <header class="w-full lg:max-w-4xl max-w-[335px] text-sm mb-6 not-has-[nav]:hidden">
-            @if (Route::has('login'))
+            {{-- @if (Route::has('login'))
                 <nav class="flex items-center justify-end gap-4">
                     @auth
                         <a
@@ -42,7 +42,7 @@
                         @endif
                     @endauth
                 </nav>
-            @endif
+            @endif --}}
         </header>
         <div class="w-full px-4">
             <main class="mx-auto grid w-full max-w-5xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">

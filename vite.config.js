@@ -10,6 +10,10 @@ export default defineConfig({
                 'resources/css/app.css',
                 'resources/js/app.js',
                 'resources/js/passkeys.js',
+                'resources/games/breakout/game.ts',
+                'resources/games/minesweeper/game.ts',
+                'resources/games/sudoku/game.ts',
+                'resources/games/tetris/game.ts',
             ],
             refresh: true,
             fonts: [
