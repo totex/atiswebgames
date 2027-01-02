@@ -45,6 +45,14 @@ class GameSeeder extends Seeder
                 'category' => 'arcade',
                 'status' => 'published',
                 'sort_order' => 4
+            ],
+            [
+                'title' => 'Five in a row',
+                'slug' => 'five-in-a-row',
+                'description' => 'Train your brain with a Five in a row game',
+                'category' => 'arcade',
+                'status' => 'published',
+                'sort_order' => 5
             ]
         ];
 
